@@ -1,0 +1,10 @@
+queries,CLIP baseline,CLIP + head,CLIP + head (no close-ups)
+source: original,0.728,0.911,0.846
+source: v2-square,1.0,1.0,1.0
+source: v3-detail,1.0,1.0,0.996
+source: v4-showcase,0.975,1.0,1.0
+view: back,0.645,0.908,0.787
+view: detail,0.225,0.87,0.77
+view: flat,0.858,0.948,0.919
+view: front,0.963,0.987,0.976
+view: side,0.991,1.0,0.991

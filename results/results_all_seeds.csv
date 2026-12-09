@@ -1,0 +1,166 @@
+seed,method,queries,n,R1,R5
+0,CLIP baseline,all queries,224,0.7857142857142857,0.8883928571428571
+0,CLIP baseline,excluding near-copies,184,0.7391304347826086,0.8641304347826086
+0,CLIP baseline,source: original,104,0.5576923076923077,0.7596153846153846
+0,CLIP baseline,source: v2-square,40,1.0,1.0
+0,CLIP baseline,source: v3-detail,40,1.0,1.0
+0,CLIP baseline,source: v4-showcase,40,0.95,1.0
+0,CLIP baseline,view: back,22,0.36363636363636365,0.6818181818181818
+0,CLIP baseline,view: detail,4,0.5,0.5
+0,CLIP baseline,view: flat,64,0.75,0.84375
+0,CLIP baseline,view: front,114,0.8771929824561403,0.9473684210526315
+0,CLIP baseline,view: side,20,0.9,1.0
+0,CLIP + head,all queries,224,0.7991071428571429,0.96875
+0,CLIP + head,excluding near-copies,184,0.7554347826086957,0.9619565217391305
+0,CLIP + head,source: original,104,0.5865384615384616,0.9326923076923077
+0,CLIP + head,source: v2-square,40,1.0,1.0
+0,CLIP + head,source: v3-detail,40,1.0,1.0
+0,CLIP + head,source: v4-showcase,40,0.95,1.0
+0,CLIP + head,view: back,22,0.5,1.0
+0,CLIP + head,view: detail,4,0.5,0.75
+0,CLIP + head,view: flat,64,0.71875,0.921875
+0,CLIP + head,view: front,114,0.8859649122807017,0.9912280701754386
+0,CLIP + head,view: side,20,0.95,1.0
+0,CLIP + head (no close-ups),all queries,224,0.7857142857142857,0.8883928571428571
+0,CLIP + head (no close-ups),excluding near-copies,184,0.7391304347826086,0.8641304347826086
+0,CLIP + head (no close-ups),source: original,104,0.5576923076923077,0.7596153846153846
+0,CLIP + head (no close-ups),source: v2-square,40,1.0,1.0
+0,CLIP + head (no close-ups),source: v3-detail,40,1.0,1.0
+0,CLIP + head (no close-ups),source: v4-showcase,40,0.95,1.0
+0,CLIP + head (no close-ups),view: back,22,0.36363636363636365,0.6818181818181818
+0,CLIP + head (no close-ups),view: detail,4,0.5,0.5
+0,CLIP + head (no close-ups),view: flat,64,0.75,0.84375
+0,CLIP + head (no close-ups),view: front,114,0.8771929824561403,0.9473684210526315
+0,CLIP + head (no close-ups),view: side,20,0.9,1.0
+1,CLIP baseline,all queries,204,0.8872549019607843,0.9411764705882353
+1,CLIP baseline,excluding near-copies,152,0.8486842105263158,0.9210526315789473
+1,CLIP baseline,source: original,48,0.6458333333333334,0.8125
+1,CLIP baseline,source: v2-square,52,1.0,1.0
+1,CLIP baseline,source: v3-detail,52,0.9615384615384616,1.0
+1,CLIP baseline,source: v4-showcase,52,0.9230769230769231,0.9423076923076923
+1,CLIP baseline,view: back,13,0.46153846153846156,0.6153846153846154
+1,CLIP baseline,view: detail,1,0.0,0.0
+1,CLIP baseline,view: flat,45,0.7555555555555555,0.8888888888888888
+1,CLIP baseline,view: front,128,0.96875,0.9921875
+1,CLIP baseline,view: side,17,1.0,1.0
+1,CLIP + head,all queries,204,0.9215686274509803,0.9901960784313726
+1,CLIP + head,excluding near-copies,152,0.8947368421052632,0.9868421052631579
+1,CLIP + head,source: original,48,0.6875,0.9583333333333334
+1,CLIP + head,source: v2-square,52,1.0,1.0
+1,CLIP + head,source: v3-detail,52,1.0,1.0
+1,CLIP + head,source: v4-showcase,52,0.9807692307692307,1.0
+1,CLIP + head,view: back,13,0.7692307692307693,0.9230769230769231
+1,CLIP + head,view: detail,1,0.0,1.0
+1,CLIP + head,view: flat,45,0.8,0.9777777777777777
+1,CLIP + head,view: front,128,0.9921875,1.0
+1,CLIP + head,view: side,17,0.8823529411764706,1.0
+1,CLIP + head (no close-ups),all queries,204,0.9264705882352942,0.9852941176470589
+1,CLIP + head (no close-ups),excluding near-copies,152,0.9013157894736842,0.9802631578947368
+1,CLIP + head (no close-ups),source: original,48,0.7708333333333334,0.9583333333333334
+1,CLIP + head (no close-ups),source: v2-square,52,1.0,1.0
+1,CLIP + head (no close-ups),source: v3-detail,52,0.9615384615384616,0.9807692307692307
+1,CLIP + head (no close-ups),source: v4-showcase,52,0.9615384615384616,1.0
+1,CLIP + head (no close-ups),view: back,13,0.6923076923076923,0.9230769230769231
+1,CLIP + head (no close-ups),view: detail,1,0.0,1.0
+1,CLIP + head (no close-ups),view: flat,45,0.8222222222222222,0.9777777777777777
+1,CLIP + head (no close-ups),view: front,128,0.984375,0.9921875
+1,CLIP + head (no close-ups),view: side,17,1.0,1.0
+2,CLIP baseline,all queries,197,0.7817258883248731,0.8781725888324873
+2,CLIP baseline,excluding near-copies,159,0.7295597484276729,0.8490566037735849
+2,CLIP baseline,source: original,83,0.5301204819277109,0.7228915662650602
+2,CLIP baseline,source: v2-square,38,1.0,1.0
+2,CLIP baseline,source: v3-detail,38,0.9473684210526315,1.0
+2,CLIP baseline,source: v4-showcase,38,0.9473684210526315,0.9736842105263158
+2,CLIP baseline,view: back,24,0.375,0.5416666666666666
+2,CLIP baseline,view: detail,4,0.25,0.25
+2,CLIP baseline,view: flat,31,0.7419354838709677,0.8387096774193549
+2,CLIP baseline,view: front,115,0.8782608695652174,0.9652173913043478
+2,CLIP baseline,view: side,23,0.8695652173913043,0.9565217391304348
+2,CLIP + head,all queries,197,0.8375634517766497,0.9746192893401016
+2,CLIP + head,excluding near-copies,159,0.7987421383647799,0.9685534591194969
+2,CLIP + head,source: original,83,0.6144578313253012,0.9397590361445783
+2,CLIP + head,source: v2-square,38,1.0,1.0
+2,CLIP + head,source: v3-detail,38,1.0,1.0
+2,CLIP + head,source: v4-showcase,38,1.0,1.0
+2,CLIP + head,view: back,24,0.625,1.0
+2,CLIP + head,view: detail,4,0.75,1.0
+2,CLIP + head,view: flat,31,0.8064516129032258,0.967741935483871
+2,CLIP + head,view: front,115,0.8782608695652174,0.9652173913043478
+2,CLIP + head,view: side,23,0.9130434782608695,1.0
+2,CLIP + head (no close-ups),all queries,197,0.7766497461928934,0.9390862944162437
+2,CLIP + head (no close-ups),excluding near-copies,159,0.7232704402515723,0.9245283018867925
+2,CLIP + head (no close-ups),source: original,83,0.5180722891566265,0.8554216867469879
+2,CLIP + head (no close-ups),source: v2-square,38,1.0,1.0
+2,CLIP + head (no close-ups),source: v3-detail,38,0.8947368421052632,1.0
+2,CLIP + head (no close-ups),source: v4-showcase,38,1.0,1.0
+2,CLIP + head (no close-ups),view: back,24,0.5,0.7916666666666666
+2,CLIP + head (no close-ups),view: detail,4,0.5,1.0
+2,CLIP + head (no close-ups),view: flat,31,0.8064516129032258,0.9032258064516129
+2,CLIP + head (no close-ups),view: front,115,0.8260869565217391,0.9739130434782609
+2,CLIP + head (no close-ups),view: side,23,0.8260869565217391,0.9565217391304348
+3,CLIP baseline,all queries,216,0.8379629629629629,0.9074074074074074
+3,CLIP baseline,excluding near-copies,169,0.7928994082840237,0.8816568047337278
+3,CLIP baseline,source: original,75,0.5866666666666667,0.7333333333333333
+3,CLIP baseline,source: v2-square,47,1.0,1.0
+3,CLIP baseline,source: v3-detail,47,0.9787234042553191,1.0
+3,CLIP baseline,source: v4-showcase,47,0.9361702127659575,1.0
+3,CLIP baseline,view: back,13,0.38461538461538464,0.6923076923076923
+3,CLIP baseline,view: detail,8,0.375,0.375
+3,CLIP baseline,view: flat,55,0.7454545454545455,0.8545454545454545
+3,CLIP baseline,view: front,114,0.9298245614035088,0.9736842105263158
+3,CLIP baseline,view: side,26,1.0,1.0
+3,CLIP + head,all queries,216,0.8518518518518519,0.9768518518518519
+3,CLIP + head,excluding near-copies,169,0.8106508875739645,0.9704142011834319
+3,CLIP + head,source: original,75,0.5866666666666667,0.9333333333333333
+3,CLIP + head,source: v2-square,47,1.0,1.0
+3,CLIP + head,source: v3-detail,47,1.0,1.0
+3,CLIP + head,source: v4-showcase,47,0.9787234042553191,1.0
+3,CLIP + head,view: back,13,0.5384615384615384,0.7692307692307693
+3,CLIP + head,view: detail,8,0.375,1.0
+3,CLIP + head,view: flat,55,0.8181818181818182,0.9636363636363636
+3,CLIP + head,view: front,114,0.9122807017543859,1.0
+3,CLIP + head,view: side,26,0.9615384615384616,1.0
+3,CLIP + head (no close-ups),all queries,216,0.8425925925925926,0.9722222222222222
+3,CLIP + head (no close-ups),excluding near-copies,169,0.7988165680473372,0.9644970414201184
+3,CLIP + head (no close-ups),source: original,75,0.56,0.92
+3,CLIP + head (no close-ups),source: v2-square,47,1.0,1.0
+3,CLIP + head (no close-ups),source: v3-detail,47,1.0,1.0
+3,CLIP + head (no close-ups),source: v4-showcase,47,0.9787234042553191,1.0
+3,CLIP + head (no close-ups),view: back,13,0.5384615384615384,0.9230769230769231
+3,CLIP + head (no close-ups),view: detail,8,0.125,0.75
+3,CLIP + head (no close-ups),view: flat,55,0.8,0.9454545454545454
+3,CLIP + head (no close-ups),view: front,114,0.9210526315789473,1.0
+3,CLIP + head (no close-ups),view: side,26,0.9615384615384616,1.0
+4,CLIP baseline,all queries,198,0.7828282828282829,0.8787878787878788
+4,CLIP baseline,excluding near-copies,151,0.7152317880794702,0.8410596026490066
+4,CLIP baseline,source: original,57,0.42105263157894735,0.6140350877192983
+4,CLIP baseline,source: v2-square,47,1.0,1.0
+4,CLIP baseline,source: v3-detail,47,0.9361702127659575,1.0
+4,CLIP baseline,source: v4-showcase,47,0.851063829787234,0.9574468085106383
+4,CLIP baseline,view: back,13,0.46153846153846156,0.6923076923076923
+4,CLIP baseline,view: detail,5,0.0,0.0
+4,CLIP baseline,view: flat,66,0.7575757575757576,0.8636363636363636
+4,CLIP baseline,view: front,94,0.851063829787234,0.9361702127659575
+4,CLIP baseline,view: side,20,0.95,1.0
+4,CLIP + head,all queries,198,0.8585858585858586,0.9393939393939394
+4,CLIP + head,excluding near-copies,151,0.8145695364238411,0.9205298013245033
+4,CLIP + head,source: original,57,0.5087719298245614,0.7894736842105263
+4,CLIP + head,source: v2-square,47,1.0,1.0
+4,CLIP + head,source: v3-detail,47,1.0,1.0
+4,CLIP + head,source: v4-showcase,47,1.0,1.0
+4,CLIP + head,view: back,13,0.38461538461538464,0.8461538461538461
+4,CLIP + head,view: detail,5,0.4,0.6
+4,CLIP + head,view: flat,66,0.8484848484848485,0.9090909090909091
+4,CLIP + head,view: front,94,0.925531914893617,0.9787234042553191
+4,CLIP + head,view: side,20,1.0,1.0
+4,CLIP + head (no close-ups),all queries,198,0.8434343434343434,0.9242424242424242
+4,CLIP + head (no close-ups),excluding near-copies,151,0.7947019867549668,0.9006622516556292
+4,CLIP + head (no close-ups),source: original,57,0.47368421052631576,0.7368421052631579
+4,CLIP + head (no close-ups),source: v2-square,47,1.0,1.0
+4,CLIP + head (no close-ups),source: v3-detail,47,1.0,1.0
+4,CLIP + head (no close-ups),source: v4-showcase,47,0.9787234042553191,1.0
+4,CLIP + head (no close-ups),view: back,13,0.38461538461538464,0.6153846153846154
+4,CLIP + head (no close-ups),view: detail,5,0.2,0.6
+4,CLIP + head (no close-ups),view: flat,66,0.803030303030303,0.9242424242424242
+4,CLIP + head (no close-ups),view: front,94,0.9361702127659575,0.9680851063829787
+4,CLIP + head (no close-ups),view: side,20,1.0,1.0

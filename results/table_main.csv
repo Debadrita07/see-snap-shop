@@ -1,0 +1,4 @@
+method,R1_mean,R1_std,R5_mean,R5_std,queries_per_split
+CLIP baseline,0.815,0.047,0.899,0.026,207.8
+CLIP + head,0.854,0.044,0.97,0.019,207.8
+CLIP + head (no close-ups),0.835,0.06,0.942,0.039,207.8
