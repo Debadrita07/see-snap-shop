@@ -110,8 +110,9 @@ Run all cells. The notebook downloads the catalog and its 1,775 images into `dat
 git), embeds them with CLIP, trains the head on 5 splits and writes every table and figure to
 `results/`. It runs on a laptop CPU; a GPU is used automatically if available.
 
-To search with your own photo, change the file path in the last demo cell to your image (cropped
-around the top) and run it.
+The last demo cell searches with every photo in `my_screenshots/`, which contains one example
+(a photo of the author). To try your own, add photos cropped around the top to that folder and run
+the cell. If the folder is empty, the cell uses a photo from the test set instead.
 
 The saved outputs were produced with Python 3.14. Exact numbers can shift by a few points with
 other library versions, which change the CLIP embeddings slightly; the head beat the baseline on
@@ -122,6 +123,7 @@ every split in both software environments tested.
 ```
 See_Snap_Shop.ipynb   the full pipeline, with saved outputs
 requirements.txt      Python packages
+my_screenshots/       example photo for the demo (add your own here)
 results/
   summary.md                          all numbers
   table_*.csv, results_all_seeds.csv  result tables (per split and averaged)
